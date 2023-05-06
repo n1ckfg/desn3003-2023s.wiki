@@ -1,6 +1,6 @@
 Welcome to the desn3003-2023s wiki!
 
-* [Week-1]
+* [[Week-1]]
 * [Week-2]
 * [Week-3]
 * [Week-4]
