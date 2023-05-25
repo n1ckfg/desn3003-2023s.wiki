@@ -2,3 +2,5 @@
 * [Mind's Eye early CG](https://www.youtube.com/watch?v=cmE4IWPaULE)
 * [Blender to AE plugin](https://projects.blender.org/blender/blender-addons-contrib/raw/branch/main/io_export_after_effects.py)
 * [Resilio sync](https://www.resilio.com/)
+* [DAIN slow-motion app (requires Windows/Nvidia GPU)](https://grisk.itch.io/dain-app)
+* [OpenPose 2D mocap app (requires Windows/Nvidia GPU](https://github.com/CMU-Perceptual-Computing-Lab/openpose/releases/tag/v1.7.0)
