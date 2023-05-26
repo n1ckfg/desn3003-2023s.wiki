@@ -1,5 +1,6 @@
 * [_Rabbit_ (2005) by Run Wrake](https://www.youtube.com/watch?v=KvMMEIGqBMQ)
 * [_The Mind's Eye_ (1990) early CG demo](https://www.youtube.com/watch?v=cmE4IWPaULE)
+* [_Bambi_ (1942) multiplane camera example](https://www.youtube.com/watch?v=_BLeHBCfCE8)
 * [Blender to AE plugin](https://projects.blender.org/blender/blender-addons-contrib/raw/branch/main/io_export_after_effects.py)
 * [Resilio sync](https://www.resilio.com/)
 * [DAIN slow-motion app (requires Windows/Nvidia GPU)](https://grisk.itch.io/dain-app)
