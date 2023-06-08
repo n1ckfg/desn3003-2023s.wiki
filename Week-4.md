@@ -17,7 +17,7 @@
 
 <pre>
 Bytes are the unit of measure for storage:
-MB/s = megabytes per second (8,192,000 bps)
+MB/s = megabytes per second (8 * 1024 * 1024 = 8,388,608 bps)
 
 Bits are the unit of measure for transmission:
 mbps = megabits per second (1,000,000 bps)
