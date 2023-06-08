@@ -2,6 +2,19 @@
 * https://fox-gieg.com/sixfeatures/
 * https://fox-gieg.com/tutorials/2005/24-bit-color/
 * https://fox-gieg.com/tutorials/2009/whats-compression/
+* https://rd.nytimes.com/projects/an-end-to-end-guide-to-photogrammetry-with-mobile-devices
+
+### Photogrammetry/3D Scanning
+#### Free: 
+* [Regard3D](https://www.regard3d.org/index.php/download) (Win, Mac, Linux)
+* [Meshroom](https://alicevision.org/#meshroom) (Win, Linux)
+#### Paid:
+* [Metashape](https://www.agisoft.com/downloads/installer) (Win, Mac, Linux)
+* [Reality Capture](https://www.capturingreality.com/realitycapture) (Win) 
+#### Apple Lidar (iOS):
+* [Polycam](https://apps.apple.com/us/app/polycam-lidar-3d-scanner/id1532482376)
+* [Record3D](https://record3d.app/)
+
 <pre>
 Bytes are the unit of measure for storage:
 MB/s = megabytes per second (8,192,000 bps)
