@@ -3,6 +3,9 @@
 * https://www.youtube.com/watch?v=y5xcvAoKojo
 * https://www.youtube.com/watch?v=uOsxXi-tu_U
 <pre>
+Blender to After Effects camera export addon:
+https://projects.blender.org/blender/blender-addons-contrib/raw/branch/main/io_export_after_effects.py
+
 Addons go in:
 Windows
 C:\Users\USER_NAME\AppData\Roaming\Blender Foundation\Blender\BLENDER_VERSION\scripts\addons
